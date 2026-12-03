@@ -1479,6 +1479,10 @@
       },
       "Startseite Schulleben Aktuelles Aktuelles",
       {
+        "image": "/fileadmin/_processed_/f/7/csm_Vorlesewettbewerb108_11532cf5c1.jpg"
+      },
+      "02.12.2026 Vorlesewettbewerb der 6. Klasse weiterlesen",
+      {
         "image": "/fileadmin/_processed_/d/7/csm_AulendorferfuerAulendorfer106_dcd54bbc7a.jpg"
       },
       "27.11.2026 Gemeinsam Gutes tun vor Weihnachten weiterlesen",
@@ -1505,11 +1509,7 @@
       {
         "image": "/fileadmin/_processed_/2/5/csm_SMV-Tag117_083ddbc106.jpg"
       },
-      "15.10.2026 SMV-Tag weiterlesen",
-      {
-        "image": "/fileadmin/_processed_/6/a/csm_Theaterhuette112_9c9596796d.jpg"
-      },
-      "08.10.2026 Neues Theaterstück am Studienkolleg St. Johann Blönried weiterlesen Siehe auch Archiv"
+      "15.10.2026 SMV-Tag weiterlesen Siehe auch Archiv"
     ]
   },
   "https://studienkolleg-st-johann.de/schulleben/theater": {
@@ -3135,13 +3135,9 @@
       },
       "Lernfit Unsere lerntherapeutische Unterstützung gibt schwachen Schülern die Möglichkeit, Unterstützung zu finden. Weiterlesen",
       {
-        "image": "/fileadmin/mediapool/baukaesten/St_Johann_Bloenried/02_Ankuendigungen_und_Berichte/02_Berichte/2022-2023/Lernfreizeit/Lernfreizeit_114.jpg"
+        "image": "/fileadmin/_processed_/c/f/csm_SOL_LOGO_8af42074a6.jpg"
       },
-      "Lernfreizeit Bei der Lernfreizeit in den Weihnachtsferien gilt das Motto: Die Starken helfen den Schwachen.",
-      {
-        "image": "/fileadmin/mediapool/baukaesten/St_Johann_Bloenried/06_Unterstuetzung/06_Unterstuetzung_in_der_Orientierungsstufe/Wenn_es_mal_nicht_laeuft_klein.png"
-      },
-      "Vertiefungsstunden Die Vertiefungsstunden sind ein Angebot für Schülerinnen und Schüler mit Förderbedarf und sind fest im Stundenplan integriert. Weiterlesen",
+      "SOL \"SOL\" bedeutet selbstorganisiertes Lernen und findet in der Unterstufe in den Fächern Mathe, Deutsch und Englisch statt. Weiterlesen",
       {
         "image": "/fileadmin/_processed_/0/7/csm_Kennenlerntag5c_322_35efe078a1.jpg"
       },
@@ -10511,6 +10507,40 @@
       },
       {
         "image": "/fileadmin/_processed_/8/6/csm_SchuetzedeinBestes110_8d9efd106b.jpg"
+      }
+    ]
+  },
+  "https://studienkolleg-st-johann.de/vorlesewettbewerb-der-6-klassen-1": {
+    "title": "Vorlesewettbewerb der 6. Klassen",
+    "content": [
+      {
+        "image": "/fileadmin/_processed_/5/a/csm__Post_Fuehrungen_Website_f52cbbb469.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/e/5/csm__Post_Fuehrungen_Website2_dc49a91c18.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/1/6/csm_IMG_5171_6b60495d4c.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/f/b/csm_A_T_40_15d5f3c3d6.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/d/1/csm_DSC_0173_63a9599c1e.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/4/1/csm_20221019_103533_b5d0ba4aff.jpg"
+      },
+      "Startseite Vorlesewettbewerb der 6. Klassen Vorlesewettbewerb der 6. Klassen",
+      {
+        "image": "/fileadmin/_processed_/f/7/csm_Vorlesewettbewerb108_67b0976ab1.jpg"
+      },
+      "Avital Mangold vertritt das Studienkolleg beim Vorlesewettbewerb des Börsenvereins des Deutschen Buchhandels im Kreisfinale. Große Spannung und beste Unterhaltung herrschten kürzlich in der Aula des Studienkollegs St. Johann Blönried: Beim Schulentscheid des traditionsreichen Vorlesewettbewerbs traten die jeweils zwei besten Leserinnen und Leser der sechsten Klassen gegeneinander an. Für die 6a waren das Avital Mangold und Rosely Falkenstein. Aus der Klasse 6b lasen die Klassensieger Christian Weber und Isabell Görk aus ihren Lieblingsbüchern vor. Sina Heck und Amelie Schramm vertraten die Klasse 6c. Für die Qualifizierung zählten Lesetechnik und Ausdruck: Wer hatte die klarste Stimme? Bei wem saßen die Betonungen am besten? Wem hörte man am liebsten zu? Die Jury bestand aus den Deutschlehrerinnen Frau Linz, Frau Ludwig und Frau Gönner, aber auch alle Sechstklässler hörten sich in der ersten Runde die gut vorbereiteten und spannend ausgestalteten Textstellen der besten VorleserInnen ihrer Stufe an. In der zweiten Runde mussten die Vorlesenden dann einen für sie unbekannten Text präsentieren. Zur Schulsiegerin wurde am Ende Avital Mangold aus der 6a gekürt, die alle Zuhörenden mit ihrer abwechslungsreichen und passend gestalteten Lesart überzeugen konnte. Als Schulsiegerin vertritt sie nun das Studienkolleg St. Johann in der nächsten Runde auf Kreisebene.",
+      {
+        "image": "/fileadmin/_processed_/c/a/csm_Vorlesewettbewerb106_249765ff12.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/f/6/csm_Vorlesewettbewerb107_550be86db5.jpg"
       }
     ]
   }
