@@ -1479,6 +1479,10 @@
       },
       "Startseite Schulleben Aktuelles Aktuelles",
       {
+        "image": "/fileadmin/_processed_/3/4/csm_Musikprobentage113_0127cb59a2.jpg"
+      },
+      "07.12.2026 Musik-Probentage weiterlesen",
+      {
         "image": "/fileadmin/_processed_/f/7/csm_Vorlesewettbewerb108_11532cf5c1.jpg"
       },
       "02.12.2026 Vorlesewettbewerb der 6. Klasse weiterlesen",
@@ -1505,11 +1509,7 @@
       {
         "image": "/fileadmin/_processed_/9/1/csm_Festrede106_a7ba587aa3.jpg"
       },
-      "10.11.2026 Über Steyler Style und St. Johanner Geist - Festrede zum 100-jährigen Jubiläum von Stefan Walser weiterlesen",
-      {
-        "image": "/fileadmin/_processed_/2/5/csm_SMV-Tag117_083ddbc106.jpg"
-      },
-      "15.10.2026 SMV-Tag weiterlesen Siehe auch Archiv"
+      "10.11.2026 Über Steyler Style und St. Johanner Geist - Festrede zum 100-jährigen Jubiläum von Stefan Walser weiterlesen Siehe auch Archiv"
     ]
   },
   "https://studienkolleg-st-johann.de/schulleben/theater": {
@@ -3717,7 +3717,7 @@
       {
         "image": "/fileadmin/_processed_/4/1/csm_20221019_103533_b5d0ba4aff.jpg"
       },
-      "Startseite Service Kalender Dezember 2026 Di 1 Mi 2 Do 3 Fr 4 Sa 5 So 6 Mo 7 Di 8 Mi 9 Do 10 Fr 11 Sa 12 So 13 Mo 14 Di 15 Mi 16 Do 17 Fr 18 Sa 19 So 20 Mo 21 Di 22 Mi 23 Do 24 Fr 25 Sa 26 So 27 Mo 28 Di 29 Mi 30 Do 31 07.12.2026 13:40 Uhr Nikolausfeier Kl. 5 11.12.2026 SMV-Weihnachtsball/Casino 15.12.2026 7:20 Uhr Morgenimpuls mit David Bösl 21.12.2026 Musikalische Adventsstunde 21.12.2026 10:15 Uhr Tutti-Proben Adventskonzert 22.12.2026 Weihnachtsgottesdienste 23.12.2026 - 10.01.2027 Weihnachtsferien 24.12.2026 Heiligabend 31.12.2026 Silvester"
+      "Startseite Service Kalender Dezember 2026 Di 1 Mi 2 Do 3 Fr 4 Sa 5 So 6 Mo 7 Di 8 Mi 9 Do 10 Fr 11 Sa 12 So 13 Mo 14 Di 15 Mi 16 Do 17 Fr 18 Sa 19 So 20 Mo 21 Di 22 Mi 23 Do 24 Fr 25 Sa 26 So 27 Mo 28 Di 29 Mi 30 Do 31 11.12.2026 SMV-Weihnachtsball/Casino 15.12.2026 7:20 Uhr Morgenimpuls mit David Bösl 21.12.2026 Musikalische Adventsstunde 21.12.2026 10:15 Uhr Tutti-Proben Adventskonzert 22.12.2026 Weihnachtsgottesdienste 23.12.2026 - 10.01.2027 Weihnachtsferien 24.12.2026 Heiligabend 31.12.2026 Silvester"
     ]
   },
   "https://studienkolleg-st-johann.de/service-1/jahrgangsstufe": {
@@ -7263,7 +7263,6 @@
     ]
   },
   "https://studienkolleg-st-johann.de/service-1/stellenangebote": {
-    "title": "Wir stellen ein",
     "content": [
       {
         "image": "/fileadmin/_processed_/5/a/csm__Post_Fuehrungen_Website_f52cbbb469.jpg"
@@ -7283,11 +7282,7 @@
       {
         "image": "/fileadmin/_processed_/4/1/csm_20221019_103533_b5d0ba4aff.jpg"
       },
-      "Startseite Service Stellenangebote Wir stellen ein Zur Verstärkung des Teams im Schulsekretariat suchen wir für unser Studienkolleg St. Johann Blönried in Aulendorf zum 01.01.2027 eine/n Schulsekretärin/Schulsekretär (m/w/d) mit einem Beschäftigungsumfang von 35 Wochenstunden. Alle Information erhalten Sie in dieser PDF-Datei",
-      {
-        "document": "/fileadmin/mediapool/baukaesten/St_Johann_Bloenried/07_Service/06_Stellenangebote/261022Ausschreibung_Okt26_Bloenried_Sekretariat_Langversion.pdf"
-      },
-      ". Das Studienkolleg St. Johann Blönried sucht ab Februar/März 2027 Vertretungslehrkräfte (m/w/d) für die Fächer Englisch, Französisch und Deutsch. Alle Informationen erhalten Sie in dieser PDF.",
+      "Startseite Service Stellenangebote Das Studienkolleg St. Johann Blönried sucht ab Februar/März 2027 Vertretungslehrkräfte (m/w/d) für die Fächer Englisch, Französisch und Deutsch. Alle Informationen erhalten Sie in dieser PDF.",
       {
         "document": "/fileadmin/mediapool/baukaesten/St_Johann_Bloenried/07_Service/06_Stellenangebote/261102AusschreibungVertretungE_F_D_ab270301.pdf"
       }
@@ -10541,6 +10536,85 @@
       },
       {
         "image": "/fileadmin/_processed_/f/6/csm_Vorlesewettbewerb107_550be86db5.jpg"
+      }
+    ]
+  },
+  "https://studienkolleg-st-johann.de/musik-probentage": {
+    "title": "Musik-Probentage",
+    "content": [
+      {
+        "image": "/fileadmin/_processed_/5/a/csm__Post_Fuehrungen_Website_f52cbbb469.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/e/5/csm__Post_Fuehrungen_Website2_dc49a91c18.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/1/6/csm_IMG_5171_6b60495d4c.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/f/b/csm_A_T_40_15d5f3c3d6.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/d/1/csm_DSC_0173_63a9599c1e.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/4/1/csm_20221019_103533_b5d0ba4aff.jpg"
+      },
+      "Startseite Musik-Probentage Musik-Probentage",
+      {
+        "image": "/fileadmin/_processed_/2/d/csm_Musikprobentage114_638ad2002b.jpg"
+      },
+      "Ende November machten sich zwei vollbepackte Reisebusse auf den Weg zur Burg Wildenstein, wo die Schüler*innen des Streicherensembles, der Bigband und des Mittel-/Oberstufenchores gemeinsam zwei sehr intensive Probentage verbringen sollten. Im wunderschönen und mit einer hauchzarten Schneeschicht bedeckten Donautal angekommen, dauerte es eine Weile, bis sich alle in dieser wirklich außergewöhnlichen Jugendherberge orientiert hatten. Die Namen der verschiedenen Gebäudeteile und Räume spiegeln die Geschichte der Burg wider: so haben wir z.B. in der ehemaligen Kapelle und der Bastei geprobt und waren im Herrenhaus, im Westturm und in der Kommandantur untergebracht. Da mussten auf dem Weg zur Musikprobe schon mal extrem steile Treppen erklommen oder auch ein Burggraben überquert werden. Neben den ausgedehnten Probephasen kam auch diesmal wieder die Stärkung der Gemeinschaft nicht zu kurz, ob beim gemeinsamen Spieleabend oder in der Freizeit, die unsere Schüler*innen alters-, klassen- und AG-gemischt miteinander verbracht haben. Nach diesen sehr arbeitsreichen Tagen sind wir bestens vorbereitet auf das nächste musikalische Ereignis in unserer Schule: am 21.12. findet um 18 Uhr das Adventskonzert statt, zu dem die ganze Schulgemeinschaft herzlich eingeladen ist.",
+      {
+        "image": "/fileadmin/_processed_/9/9/csm_Musikprobentage106_837b89a206.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/5/c/csm_Musikprobentage107_2ab9f267b4.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/f/0/csm_Musikprobentage108_70d61b803b.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/3/5/csm_Musikprobentage109_b628112624.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/d/3/csm_Musikprobentage110_54175107f4.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/1/f/csm_Musikprobentage111_a7832359b5.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/b/5/csm_Musikprobentage112_c062f9a30a.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/3/4/csm_Musikprobentage113_ddf4f8b51e.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/2/d/csm_Musikprobentage114_41f1f53c74.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/0/a/csm_Musikprobentage115_dcfd69c0d2.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/2/a/csm_Musikprobentage116_4784a692eb.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/b/9/csm_Musikprobentage117_027769608f.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/5/6/csm_Musikprobentage118_15f18899d5.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/8/6/csm_Musikprobentage119_df6e3160b3.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/c/6/csm_Musikprobentage120_38d665a2d8.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/7/4/csm_Musikprobentage121_1e071048d9.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/1/5/csm_Musikprobentage122_eadac099f8.jpg"
       }
     ]
   }
