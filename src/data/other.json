@@ -1479,6 +1479,10 @@
       },
       "Startseite Schulleben Aktuelles Aktuelles",
       {
+        "image": "/fileadmin/_processed_/7/5/csm_SMV-Nikolaus106_cbd00eb4f6.jpg"
+      },
+      "10.12.2026 SMV-Nikolaus weiterlesen",
+      {
         "image": "/fileadmin/_processed_/3/4/csm_Musikprobentage113_0127cb59a2.jpg"
       },
       "07.12.2026 Musik-Probentage weiterlesen",
@@ -1505,11 +1509,7 @@
       {
         "image": "/fileadmin/_processed_/c/e/csm_Nachruf_Pater_Holzgartner-Endversion-mit_Bild_9ee1201a9f.jpg"
       },
-      "10.11.2026 Das Studienkolleg St. Johann trauert um seinen ehemaligen Kollegsdirektor Pater Rudolf Holzgartner SVD weiterlesen",
-      {
-        "image": "/fileadmin/_processed_/9/1/csm_Festrede106_a7ba587aa3.jpg"
-      },
-      "10.11.2026 Über Steyler Style und St. Johanner Geist - Festrede zum 100-jährigen Jubiläum von Stefan Walser weiterlesen Siehe auch Archiv"
+      "10.11.2026 Das Studienkolleg St. Johann trauert um seinen ehemaligen Kollegsdirektor Pater Rudolf Holzgartner SVD weiterlesen Siehe auch Archiv"
     ]
   },
   "https://studienkolleg-st-johann.de/schulleben/theater": {
@@ -7166,7 +7166,28 @@
   },
   "https://studienkolleg-st-johann.de/eine-stunde-im-advent": {
     "content": [
-      "Diese Seite wurde nicht gefunden!"
+      {
+        "image": "/fileadmin/_processed_/5/a/csm__Post_Fuehrungen_Website_f52cbbb469.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/e/5/csm__Post_Fuehrungen_Website2_dc49a91c18.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/1/6/csm_IMG_5171_6b60495d4c.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/f/b/csm_A_T_40_15d5f3c3d6.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/d/1/csm_DSC_0173_63a9599c1e.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/4/1/csm_20221019_103533_b5d0ba4aff.jpg"
+      },
+      "Startseite Eine Stunde im Advent",
+      {
+        "image": "/fileadmin/mediapool/baukaesten/St_Johann_Bloenried/02_Ankuendigungen_und_Berichte/01_Ankuendigungen/20261204_St.Johann_Adventsplakat__420_x_297_mm__1_.jpg"
+      }
     ]
   },
   "https://studienkolleg-st-johann.de/glanzvoller-abend-zehner-tanzkraenzchen-bis-nach-mitternacht": {
@@ -10615,6 +10636,64 @@
       },
       {
         "image": "/fileadmin/_processed_/1/5/csm_Musikprobentage122_eadac099f8.jpg"
+      }
+    ]
+  },
+  "https://studienkolleg-st-johann.de/smv-1": {
+    "title": "SMV-Nikolaus",
+    "content": [
+      {
+        "image": "/fileadmin/_processed_/5/a/csm__Post_Fuehrungen_Website_f52cbbb469.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/e/5/csm__Post_Fuehrungen_Website2_dc49a91c18.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/1/6/csm_IMG_5171_6b60495d4c.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/f/b/csm_A_T_40_15d5f3c3d6.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/d/1/csm_DSC_0173_63a9599c1e.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/4/1/csm_20221019_103533_b5d0ba4aff.jpg"
+      },
+      "Startseite SMV - Nikolaus SMV-Nikolaus",
+      {
+        "image": "/fileadmin/_processed_/7/5/csm_SMV-Nikolaus106_5b591b7e3e.jpg"
+      },
+      "Egal ob „Lasst uns froh und munter sein“, „O Tannenbaum“ oder „In der Weihnachtsbäckerei“: Am vergangenen Dienstag, dem 08.12., waren die verschiedensten Weihnachtslieder im ganzen Schulhaus zu hören. Der Nikolaus war an unserer Schule unterwegs und brachte eine vorweihnachtliche Überraschung mit. Gemeinsam mit Knecht Ruprecht und einigen Helferinnen und Helfern zog er während des Unterrichts von Klassenzimmer zu Klassenzimmer. Die weihnachtliche Gruppe hatte frisch gebackene Hefenikoläuse dabei, die sie gegen ein gesungenes Lied oder ein aufgesagtes Gedicht an die Schülerinnen und Schüler verteilte. Weihnachtslieder und fröhliche Musik begleiteten die Aktion und sorgten in den Klassenzimmern für gute Stimmung. Die Überraschung brachte eine schöne Abwechslung in den Schulalltag und stimmte auf die Weihnachtszeit ein."
+    ]
+  },
+  "https://studienkolleg-st-johann.de/around-the-world-musikalischer-abend-der-j2": {
+    "title": "Around the World - Musikalischer Abend",
+    "content": [
+      {
+        "image": "/fileadmin/_processed_/5/a/csm__Post_Fuehrungen_Website_f52cbbb469.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/e/5/csm__Post_Fuehrungen_Website2_dc49a91c18.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/1/6/csm_IMG_5171_6b60495d4c.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/f/b/csm_A_T_40_15d5f3c3d6.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/d/1/csm_DSC_0173_63a9599c1e.jpg"
+      },
+      {
+        "image": "/fileadmin/_processed_/4/1/csm_20221019_103533_b5d0ba4aff.jpg"
+      },
+      "Startseite Around the World - Musikalischer Abend der J2 Around the World - Musikalischer Abend",
+      {
+        "image": "/fileadmin/mediapool/baukaesten/St_Johann_Bloenried/02_Ankuendigungen_und_Berichte/01_Ankuendigungen/0002.jpg"
+      },
+      {
+        "image": "/fileadmin/mediapool/baukaesten/St_Johann_Bloenried/02_Ankuendigungen_und_Berichte/01_Ankuendigungen/0001.jpg"
       }
     ]
   }
